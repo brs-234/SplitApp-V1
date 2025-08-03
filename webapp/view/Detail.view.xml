@@ -1,0 +1,46 @@
+<mvc:View controllerName="com.brs.splitapp.controller.Detail"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:layout="sap.ui.layout"
+    xmlns:u="sap.uxap">
+        <u:ObjectPageLayout id="obLayout" >
+            <u:headerTitle>
+                <u:ObjectPageDynamicHeaderTitle id="oPageDynamicTitle">
+                    <u:expandedContent>
+                        <Title id="eTitle" text="Header when Expanded"/>
+                    </u:expandedContent>                        
+                    <u:snappedHeading>
+                        <Title id="sTutle" text="Header when Collpased"/>
+                    </u:snappedHeading>
+                </u:ObjectPageDynamicHeaderTitle>
+            </u:headerTitle>
+            <u:headerContent>
+                <FlexBox id="fBox" wrap="Wrap" fitContainer="true" >                 
+                    <layout:VerticalLayout id="layout1" class="sapUiSmallMarginBeginEnd">
+                        <Link id="link1" text="+33 6 4512 5158"/>
+                        <Link id="link2"  text="DeniseSmith@sap.com"/>
+                    </layout:VerticalLayout>
+
+                    <layout:HorizontalLayout id="layout2" class="sapUiSmallMarginBeginEnd">
+                        <Image id="img1" src="./test-resources/sap/uxap/images/linkedin.png"/>
+                        <Image id="img2" src="./test-resources/sap/uxap/images/Twitter.png" class="sapUiSmallMarginBegin"/>
+                    </layout:HorizontalLayout>
+
+                    <layout:VerticalLayout id="vLayout1" class="sapUiSmallMarginBeginEnd">
+                        <Label id="label1" text="{Supplier/ContactName}"/>
+                        <VBox id="vBox">
+                            <Label id="label2" text="Achieved goals"/>
+                            <ProgressIndicator id="pbar1" percentValue="30" displayValue="30%"/>
+                        </VBox>
+                    </layout:VerticalLayout>
+
+                    <layout:VerticalLayout id="vLayout2" class="sapUiSmallMarginBeginEnd">
+                        <Label id="label3" text="San Jose, USA"/>
+                    </layout:VerticalLayout>
+                    <layout:HorizontalLayout id="hor1">
+                        
+                    </layout:HorizontalLayout>
+                </FlexBox>
+		    </u:headerContent>
+        </u:ObjectPageLayout>
+</mvc:View>

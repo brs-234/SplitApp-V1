@@ -1,0 +1,15 @@
+<mvc:View controllerName="com.brs.splitapp.controller.App"
+    displayBlock="true"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <App id="app">
+       <SplitApp id="splitApp" initialDetail="detail" initialMaster="listPage">
+            <masterPages> 
+                <mvc:XMLView id="mainPageView" viewName="com.brs.splitapp.view.Master"></mvc:XMLView>
+            </masterPages>
+            <detailPages> 
+                <mvc:XMLView id="detailPageView" viewName="com.brs.splitapp.view.Detail"></mvc:XMLView>
+            </detailPages>
+       </SplitApp>
+    </App>
+</mvc:View>

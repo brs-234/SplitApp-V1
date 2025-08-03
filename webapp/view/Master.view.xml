@@ -1,0 +1,34 @@
+<mvc:View controllerName="com.brs.splitapp.controller.Master"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:u="sap.uxap">
+        <Page id="listPage"  backgroundDesign= "List">  
+            <customHeader> 
+                <Toolbar id="toolbarMaster"> 
+                    <Title id="titleCarrier" text="Products"/> 
+                    <ToolbarSpacer id="toolbarSpacerMaster"/> 
+                    <Button id="buttonRefresh" icon="sap-icon://refresh" type="Transparent" press="onRefreshList"/> 
+                </Toolbar> 
+            </customHeader>
+            <List id="list" items="{
+                                    path: '/Products'    ,
+                                    parameters :{
+                                        expand:'Supplier'
+                                    },
+                                    events:{
+                                        dataReceived: '.onDataReceived'
+                                    }                                          
+                                }"
+                            growing="true"
+                            growingThreshold="10"
+                            mode="SingleSelect" >
+                <StandardListItem id="sListItem"
+                                    title="{ProductName} - {ProductID}"
+                                    description="{QuantityPerUnit}"
+                                    info="{UnitPrice}"
+                                    type="Active"
+                                    press="onNavigation">
+                </StandardListItem>
+            </List>
+        </Page> 
+</mvc:View>
